@@ -1,0 +1,25 @@
+date,name,region,value
+2025-01,Widget A,North,4200
+2025-01,Widget B,South,3100
+2025-01,Widget C,East,2800
+2025-02,Widget A,North,4800
+2025-02,Widget B,South,2900
+2025-02,Widget C,East,3400
+2025-03,Widget A,North,5200
+2025-03,Widget B,South,4100
+2025-03,Widget C,East,3900
+2025-04,Widget A,North,4700
+2025-04,Widget B,South,3800
+2025-04,Widget C,East,4200
+2025-05,Widget A,North,6100
+2025-05,Widget B,South,5200
+2025-05,Widget C,East,4800
+2025-06,Widget A,North,5800
+2025-06,Widget B,South,4900
+2025-06,Widget C,East,5100
+2025-07,Widget A,North,6400
+2025-07,Widget B,South,5500
+2025-07,Widget C,East,4600
+2025-08,Widget A,North,7100
+2025-08,Widget B,South,6200
+2025-08,Widget C,East,5300
